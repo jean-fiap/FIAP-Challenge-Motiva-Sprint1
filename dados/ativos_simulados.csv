@@ -1,0 +1,13 @@
+id,tipo,km,segmento,trecho_critico,criticidade,instalacao,vida_util_anos,estado,disp_30d,alarmes_baixo,alarmes_medio,alarmes_alto,falhas_90d,dias_desde_preventiva,intervalo_preventiva,horas_indisp_atual
+CFTV-014,CFTV,8,travessia urbana,S,4,2021-03,8,OPERANTE,99.6,1,0,0,0,40,180,0
+CFTV-031,CFTV,72,túnel na serra,S,5,2018-06,8,DEGRADADO,96.2,6,4,1,2,200,180,0
+CFTV-047,CFTV,101,planalto,N,2,2023-01,8,OPERANTE,99.9,0,0,0,0,30,180,0
+PMV-003,PMV,18,travessia urbana,S,4,2019-09,10,OPERANTE,98.7,3,1,0,1,150,180,0
+PMV-007,PMV,58,acesso à serra,S,5,2017-02,10,DEGRADADO,93.5,8,5,2,3,260,180,0
+PMV-011,PMV,110,planalto,N,3,2022-05,10,OPERANTE,99.4,1,0,0,0,60,180,0
+SAT-005,SAT,25,planalto,N,2,2020-08,10,OPERANTE,99.1,2,0,0,0,90,365,0
+SAT-009,SAT,88,planalto,N,2,2016-11,10,DEGRADADO,91.0,10,6,1,2,400,365,0
+SCA-002,SCA,66,serra com neblina,S,5,2020-04,10,OPERANTE,99.0,2,2,0,0,170,180,0
+SCA-004,SCA,40,planalto,N,3,2021-10,10,OPERANTE,99.7,0,0,0,0,50,180,0
+CBX-021,CALLBOX,75,serra sem cobertura celular,S,5,2015-07,12,INOPERANTE,62.0,4,3,3,4,300,180,30
+CBX-033,CALLBOX,95,planalto,N,3,2019-12,12,OPERANTE,98.2,2,1,0,1,120,180,0
